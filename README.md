@@ -143,26 +143,3 @@ Paper targets: ~65% ISD reduction, 25% better ISD than LQG on average.
 ### Earthquake Records
 
 Download from [PEER NGA-West2](https://ngawest2.berkeley.edu) and place in `records/`:
-
-| Name | File |
-|------|------|
-| Northridge (W Pico) | RSN1044_NORTHR_WPI046.AT2 |
-| Northridge (Sylmar) | RSN1086_NORTHR_SYL090.AT2 |
-| Kobe | RSN1116_KOBE_KJM000.AT2 |
-| Chi-Chi | RSN1244_CHICHI_CHY101-E.AT2 |
-| Loma Prieta | RSN752_LOMAP_CAP000.AT2 |
-| Imperial Valley | RSN169_IMPVALL.H_H-DLT262.AT2 |
-| Coalinga | RSN355_COALINGA.H_H-PVP360.AT2 |
-
----
-
-## Week-by-Week Checklist
-
-- [x] **Week 1** — Structural matrices (M, K, C), natural frequencies
-- [x] **Week 2** — Newmark-β solver, dynamic response verification
-- [x] **Week 3** — Earthquake loader (AT2 + synthetic generator)
-- [x] **Week 4** — Gym environment (state, action, reward)
-- [x] **Week 5** — SAC training loop (1.5M steps, γ=0.999)
-- [x] **Week 6** — LQG controller (LQR + Kalman Filter)
-- [ ] **Week 7** — Evaluation on 7 earthquake records, J1–J4 plots
-- [ ] **Week 8** — Robustness study (±10% mass/stiffness), final report
