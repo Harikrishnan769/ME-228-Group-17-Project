@@ -52,31 +52,36 @@ RL-Controller/
 pip install numpy scipy gymnasium torch matplotlib
 ```
 
-### 2. Verify structural model (Week 1–2)
+### 2. Verify structural model 
 
 ```bash
 python tests/test_structure.py
 ```
 
-### 3. Verify RL environment (Week 4)
+### 3. Verify RL environment 
 
 ```bash
 python tests/test_env.py
 ```
 
-### 4. Verify LQG baseline (Week 6)
+### 4. Verify LQG baseline 
 
 ```bash
 python tests/test_lqg.py
 ```
 
-### 5. Train the RL agent (Week 5)
+### 5. Train the RL agent
 
 ```bash
 python training/train_sac.py
 ```
+### 5. Run the evaluations
 
-Training runs 1.5 million steps (≈ 2–4 hours on GPU, longer on CPU).
+```bash
+python evaluation/evaluate.py
+```
+
+Training runs 1.5 million steps (≈ 8-12 hours on GPU, longer on CPU).
 Checkpoints are saved to `results/models/`.
 
 ### 6. Evaluate (Week 7)
